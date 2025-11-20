@@ -1,6 +1,6 @@
-from dotenv import load_dotenv
 from os import getenv
-from typing import Final
+
+from dotenv import load_dotenv
 #Todo: If the number of environment variables increases to more than 10, rewrite to pydantic-settings
 
 class Config:

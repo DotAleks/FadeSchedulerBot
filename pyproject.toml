@@ -6,6 +6,12 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "aiogram>=3.22.0",
+    "asyncpg>=0.30.0",
     "python-dotenv>=1.2.1",
     "sqlalchemy>=2.0.44",
+]
+
+[dependency-groups]
+dev = [
+    "flake8>=7.3.0",
 ]
